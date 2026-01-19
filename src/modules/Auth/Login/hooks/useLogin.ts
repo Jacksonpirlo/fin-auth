@@ -28,7 +28,7 @@ const useLogin = () => {
             if (res.status === 200) {
             toast.success(`Bienvenido ${res.data.user.email}`, {autoClose: 2000})
             setTimeout(() => {
-                router.push(res.data.user?.redirectTo)
+                window.location.href = 'https://fin-dashboard-kappa.vercel.app/'
             }, 2000)
         } 
         } catch (error) {

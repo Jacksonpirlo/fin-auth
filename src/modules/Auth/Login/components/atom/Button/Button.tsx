@@ -1,5 +1,4 @@
-import { ButtonProps } from "../../dto/ButtonProps";
-
+import { ButtonProps } from "../../../dto/ButtonProps";
 
 const Button = ({onClick, className, text}: ButtonProps) => {
     return(

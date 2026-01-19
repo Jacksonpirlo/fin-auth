@@ -15,7 +15,7 @@ const Form = ({title, buttonText, className, fields, onSubmit}: FormProps) => {
     };
 
     return(
-        <form className={`${className} flex justify-center items-center p-10 mt-50 flex-col m-5 rounded-xs`} onSubmit={handleSubmit}>
+        <form className={`${className} flex justify-center items-center p-10 mt-50 w-125 flex-col m-5 rounded-xs`} onSubmit={handleSubmit}>
             <h1 className="text-center m-5 font-bold text-2xl">{title}</h1>
             {fields.map((field, index) => (
                 <LabelInputs 

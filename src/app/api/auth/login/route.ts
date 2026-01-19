@@ -43,7 +43,7 @@ export async function POST(request: NextRequest) {
           id: user._id,
           name: user.name,
           email: user.email,
-          redirectTo: "/dashboard"
+          redirectTo: "https://fin-dashboard-kappa.vercel.app/"
         }
       },
       { status: 200 }
